@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\geniu\\Desktop\\VS 2022 - C# Tasks\\GenericExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5FBEBF97-54EC-4B75-91D9-93925796C7CD}|GenericExample.csproj|c:\\users\\geniu\\desktop\\vs 2022 - c# tasks\\genericexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FBEBF97-54EC-4B75-91D9-93925796C7CD}|GenericExample.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FBEBF97-54EC-4B75-91D9-93925796C7CD}|GenericExample.csproj|c:\\users\\geniu\\desktop\\vs 2022 - c# tasks\\genericexample\\models\\listgeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FBEBF97-54EC-4B75-91D9-93925796C7CD}|GenericExample.csproj|solutionrelative:models\\listgeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListGeneric.cs",
+              "DocumentMoniker": "C:\\Users\\geniu\\Desktop\\VS 2022 - C# Tasks\\GenericExample\\Models\\ListGeneric.cs",
+              "RelativeDocumentMoniker": "Models\\ListGeneric.cs",
+              "ToolTip": "C:\\Users\\geniu\\Desktop\\VS 2022 - C# Tasks\\GenericExample\\Models\\ListGeneric.cs",
+              "RelativeToolTip": "Models\\ListGeneric.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAQwFYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:46:14.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\geniu\\Desktop\\VS 2022 - C# Tasks\\GenericExample\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\geniu\\Desktop\\VS 2022 - C# Tasks\\GenericExample\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:03:09.428Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
